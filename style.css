@@ -39,7 +39,7 @@ li { margin-bottom: 6px; }
 .hero h1 { font-size: 46px; margin: 18px 0 4px; }
 .hero .sub { font-size: 18px; max-width: 520px; margin: 0 auto 22px; }
 .pictures { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; margin: 26px 0; }
-.pictures img { width: 100%; display: block; border-radius: 18px; border: 1px solid var(--edge); box-shadow: 0 12px 30px rgba(0,0,0,0.4); }
+.pictures img { width: 100%; height: auto; aspect-ratio: 4 / 5; display: block; border-radius: 18px; border: 1px solid var(--edge); box-shadow: 0 12px 30px rgba(0,0,0,0.4); }
 .buttons { display: flex; gap: 12px; justify-content: center; flex-wrap: wrap; margin-top: 8px; }
 .button {
   display: inline-block; padding: 12px 24px; border-radius: 999px; font-weight: 700; text-decoration: none;
